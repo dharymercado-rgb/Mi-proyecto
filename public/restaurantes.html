@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express Flavor - Restaurantes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles/restaurant.css">
+  <link rel="stylesheet" href="styles/profile.css">
+</head>
+<body class="restaurant-selection">
+
+  <header class="main-header">
+    <h2>Elige tu restaurante favorito</h2>
+    <div class="header-actions">
+      <div class="user-info" title="Usuario actual">
+        <span class="user-avatar">👤</span>
+        <span class="user-name" id="current-user-name">Invitado</span>
+      </div>
+      <button id="logout-btn" class="logout-btn">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <script src="components/restaurant-card.js"></script>
+
+  <div id="restaurant-list" class="restaurant-list">
+  </div>
+
+  <script type="module" src="scripts/handlers/main-handler.js"></script>
+</body>
+</html>

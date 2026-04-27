@@ -1,0 +1,30 @@
+restaurant-card {
+  --card-bg-start: #f5f5f5;
+  --card-bg-end: #e0e0e0;
+  --card-border-color: rgba(255,255,255,0.5);
+  --card-text-color: white;
+  --card-accent: #333;
+}
+
+restaurant-card .restaurant-card {
+  background: linear-gradient(135deg, var(--card-bg-start), var(--card-bg-end));
+  color: var(--card-text-color);
+  border-radius: 20px;
+  text-align: center;
+  padding: 25px 15px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+restaurant-card .restaurant-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--card-border-color);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
